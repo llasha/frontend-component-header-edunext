@@ -12,5 +12,3 @@ module.config.js
 src/i18n/messages
 
 .npmrc
-
-.npmrc
