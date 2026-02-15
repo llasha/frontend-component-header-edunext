@@ -8,7 +8,8 @@ import {
   injectIntl,
 } from '@edx/frontend-platform/i18n';
 import { getConfig } from '@edx/frontend-platform'; // Agregar este import
-import { getLocale } from '@edx/frontend-platform/i18n/lib';
+// import { getLocale } from '@edx/frontend-platform/i18n/lib';
+import { getLocale } from '@edx/frontend-platform/i18n';
 import { Dropdown } from '@openedx/paragon';
 import { Language } from '@openedx/paragon/icons';
 
